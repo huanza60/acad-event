@@ -1,0 +1,27 @@
+{
+  "name": "acad-event-frontend",
+  "version": "1.0.0",
+  "description": "Frontend do AcadEvent",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.468.0",
+    "qrcode": "^1.5.4",
+    "qrcode.react": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.2",
+    "gh-pages": "^6.2.0",
+    "vite": "^8.0.16"
+  }
+}
